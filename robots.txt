@@ -1,0 +1,3 @@
+# Crawl everything. You will find nothing.
+User-agent: *
+Allow: /
